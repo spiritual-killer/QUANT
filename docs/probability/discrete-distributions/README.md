@@ -2,6 +2,8 @@
 
 [Probability](../README.md) › Discrete distributions · 10 problems
 
+<div class="game-topic" data-topic="probability/discrete-distributions/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

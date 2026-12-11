@@ -1,56 +1,19 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Numbers &amp; Plots drills</title>
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#12161c);--ink:light-dark(#151a21,#e8ecf1);--mute:light-dark(#5a6472,#9ca8b7);--line:light-dark(#e1e5ea,#28313d);--card:light-dark(#f3f5f8,#1a2029);--acc:#cc3816;--ok:light-dark(#15784e,#58c792);--no:light-dark(#b5302a,#ff8277);--m3:light-dark(#4f5f74,#6d7f97)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Inter,sans-serif}
-main{max-width:860px;margin:0 auto;padding:28px 16px 60px}
-h1{font-size:clamp(32px,5vw,44px);line-height:1.1;margin:0 0 6px}
-h2{font-size:24px;line-height:1.2;margin:0 0 8px}
-a{color:inherit}
-.muted{color:var(--mute)}
-.card{background:var(--card);border-radius:14px;padding:18px 20px;margin:14px 0}
-.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 16px inherit;cursor:pointer}
-.btn:hover{border-color:var(--ink)}.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}.btn.ghost{border-color:transparent;color:var(--mute)}
-.btn:disabled{opacity:.6;cursor:default}
-.acts{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
-.pcrumb{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.sprint{text-align:center;padding:10px 0 30px}
-.srow2{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.big{font-weight:800;font-size:40px;font-variant-numeric:tabular-nums}
-.sq{font-weight:800;font-size:clamp(40px,9vw,64px);line-height:1.1;margin:30px 0 20px;font-variant-numeric:tabular-nums}
-.sform{display:flex;gap:8px;justify-content:center;max-width:420px;margin:0 auto}
-.sform input{flex:1;min-height:52px;font-size:22px;text-align:center;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
-.fig{position:relative}.chart{height:320px;margin:12px 0}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-.pfr{fill:none;stroke:var(--line)}.pp{fill:var(--acc);opacity:.75}.pb{fill:var(--m3)}.pl{fill:none;stroke:var(--acc);stroke-width:1.6}.pg{stroke:var(--line)}
-.pax{font:13px system-ui,sans-serif;fill:var(--mute);text-anchor:middle}
-.mc{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
-.mc .btn.good{background:var(--ok);border-color:var(--ok);color:#fff;opacity:1}.mc .btn.bad{background:var(--no);border-color:var(--no);color:#fff;opacity:1}
-.okt{color:var(--ok)}.err{color:var(--no)}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-@media(max-width:600px){.chart{height:260px}}
-</style>
-</head>
-<body>
-<main>
-<p><a href="./">← Numbers &amp; Plots</a></p>
-<h1>Numbers &amp; Plots</h1>
-<p class="muted">Fresh questions every time. Best scores are kept in this browser.</p>
-<div id="pbody"></div>
-</main>
-<script>
+/* Numbers & Plots drills, rendered into #drills-root. Uses the game state from game.js. */
+(function () {
+  function start() {
+    const root = document.getElementById('drills-root');
+    if (!root || root.dataset.on || !window.AscentGame) return;
+    root.dataset.on = 1;
+    root.innerHTML = '<div id="pbody"></div>';
+
 {
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const fmt = t => `${Math.floor((t || 0) / 60)}:${String((t || 0) % 60).padStart(2, '0')}`;
-const KEY = 'ascent-drills-v1';
-let PS; try { PS = JSON.parse(localStorage.getItem(KEY)) || null; } catch (e) { PS = null; }
-if (!PS || !PS.drills) PS = { drills: { best: {}, runs: [], plots: {} } };
-const saveP = () => { try { localStorage.setItem(KEY, JSON.stringify(PS)); } catch (e) {} };
+const G = window.AscentGame;
+const PS = { drills: G.drills() };
+['best', 'runs', 'plots'].forEach(k => { if (PS.drills[k] == null) PS.drills[k] = k === 'runs' ? [] : {}; });
+const saveP = () => G.save();
 const UI = { drill: null };
 const C = () => ({ flash: () => {} });
 /* ---------- Numbers & Plots drills ---------- */
@@ -86,7 +49,7 @@ function finishSprint() {
   const d = PS.drills, key = sprint.mins + 'm';
   d.best[key] = Math.max(d.best[key] || 0, sprint.ok);
   d.runs = [{ m: sprint.mins, ok: sprint.ok, wrong: sprint.wrong, date: new Date().toISOString().slice(0, 10) }, ...(d.runs || [])].slice(0, 20);
-  sprint.done = true; saveP(); renderDrills();
+  sprint.done = true; G.award(sprint.ok); G.toast(`+${sprint.ok} XP`, 'Sprint finished.', 'xp'); renderDrills(); G.refresh();
 }
 function submitSprint(v) {
   if (!sprint || sprint.done) return;
@@ -208,8 +171,8 @@ function drillClick(a, b) {
   if (a === 'pgo') { UI.drill = 'plots'; plot = newPlot(); renderDrills(); return; }
   if (a === 'pnext') { plot = newPlot(); renderDrills(); return; }
   if (a === 'pick' && plot && !plot.picked) {
-    plot.picked = b.dataset.v; const ps = PS.drills.plots, k = plot.type; ps[k] = ps[k] || [0, 0]; ps[k][1]++; if (plot.picked === plot.ans) ps[k][0]++;
-    saveP(); renderDrills();
+    plot.picked = b.dataset.v; const ps = PS.drills.plots, k = plot.type; ps[k] = ps[k] || [0, 0]; ps[k][1]++; if (plot.picked === plot.ans) { ps[k][0]++; G.award(3); G.toast('+3 XP', 'Correct read.', 'xp'); } else saveP();
+    renderDrills(); G.refresh();
   }
 }
 document.addEventListener('submit', e => {
@@ -218,9 +181,10 @@ document.addEventListener('submit', e => {
 });
 
 
-document.addEventListener('click', e => { const b = e.target.closest('[data-p]'); if (b) drillClick(b.dataset.p, b); });
+document.addEventListener('click', e => { const b = e.target.closest('#drills-root [data-p]'); if (b) drillClick(b.dataset.p, b); });
 renderDrills();
 }
-</script>
-</body>
-</html>
+
+  }
+  if (window.document$) document$.subscribe(start); else document.addEventListener('DOMContentLoaded', start);
+})();

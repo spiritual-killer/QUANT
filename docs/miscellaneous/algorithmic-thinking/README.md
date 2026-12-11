@@ -2,6 +2,8 @@
 
 [Miscellaneous](../README.md) › Algorithmic thinking · 8 problems
 
+<div class="game-topic" data-topic="miscellaneous/algorithmic-thinking/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

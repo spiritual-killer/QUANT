@@ -2,6 +2,8 @@
 
 [Linear Algebra (through ML)](../README.md) › Eigenvalues & PCA · 10 problems
 
+<div class="game-topic" data-topic="linear-algebra/eigenvalues-pca/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

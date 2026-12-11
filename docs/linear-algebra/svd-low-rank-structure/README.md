@@ -2,6 +2,8 @@
 
 [Linear Algebra (through ML)](../README.md) › SVD & low-rank structure · 10 problems
 
+<div class="game-topic" data-topic="linear-algebra/svd-low-rank-structure/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

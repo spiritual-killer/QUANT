@@ -2,6 +2,8 @@
 
 [Probability](../README.md) › Random walks, ruin & martingales · 10 problems
 
+<div class="game-topic" data-topic="probability/random-walks-ruin-martingales/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

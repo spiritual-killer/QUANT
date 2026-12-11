@@ -4,6 +4,8 @@ Linear algebra seen through machine learning: projections and least squares, eig
 
 **50 problems** · 15 easy · 20 medium · 15 hard
 
+<div class="game-section" data-sec="linear-algebra"></div>
+
 ## [Projections & least squares](projections-least-squares/README.md)
 
 | # | Problem | Level | Thinking moves |

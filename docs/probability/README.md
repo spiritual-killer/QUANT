@@ -4,6 +4,8 @@ Green Book and *Heard on the Street* style probability: Bayes, expectation trick
 
 **100 problems** · 30 easy · 40 medium · 30 hard
 
+<div class="game-section" data-sec="probability"></div>
+
 ## [Conditional probability & Bayes](conditional-probability-bayes/README.md)
 
 | # | Problem | Level | Thinking moves |

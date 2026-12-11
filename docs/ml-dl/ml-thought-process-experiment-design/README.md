@@ -2,6 +2,8 @@
 
 [ML & DL](../README.md) › ML thought process & experiment design · 10 problems
 
+<div class="game-topic" data-topic="ml-dl/ml-thought-process-experiment-design/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

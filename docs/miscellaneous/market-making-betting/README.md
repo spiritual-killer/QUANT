@@ -2,6 +2,8 @@
 
 [Miscellaneous](../README.md) › Market making & betting · 4 problems
 
+<div class="game-topic" data-topic="miscellaneous/market-making-betting/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

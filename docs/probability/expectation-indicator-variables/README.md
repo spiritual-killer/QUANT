@@ -2,6 +2,8 @@
 
 [Probability](../README.md) › Expectation & indicator variables · 10 problems
 
+<div class="game-topic" data-topic="probability/expectation-indicator-variables/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

@@ -2,6 +2,8 @@
 
 [ML & DL](../README.md) › Neural-network fundamentals · 10 problems
 
+<div class="game-topic" data-topic="ml-dl/neural-network-fundamentals/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

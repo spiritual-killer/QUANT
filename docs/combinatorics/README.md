@@ -4,6 +4,8 @@ Pure counting: bijections, stars and bars, inclusion–exclusion, recursions and
 
 **30 problems** · 10 easy · 10 medium · 10 hard
 
+<div class="game-section" data-sec="combinatorics"></div>
+
 ## [Counting principles & bijections](counting-principles-bijections/README.md)
 
 | # | Problem | Level | Thinking moves |

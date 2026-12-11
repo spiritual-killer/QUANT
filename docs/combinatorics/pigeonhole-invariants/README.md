@@ -2,6 +2,8 @@
 
 [Combinatorics](../README.md) › Pigeonhole & invariants · 6 problems
 
+<div class="game-topic" data-topic="combinatorics/pigeonhole-invariants/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

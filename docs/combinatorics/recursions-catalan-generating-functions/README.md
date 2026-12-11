@@ -2,6 +2,8 @@
 
 [Combinatorics](../README.md) › Recursions, Catalan & generating functions · 6 problems
 
+<div class="game-topic" data-topic="combinatorics/recursions-catalan-generating-functions/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

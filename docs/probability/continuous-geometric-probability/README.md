@@ -2,6 +2,8 @@
 
 [Probability](../README.md) › Continuous & geometric probability · 10 problems
 
+<div class="game-topic" data-topic="probability/continuous-geometric-probability/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

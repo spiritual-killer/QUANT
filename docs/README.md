@@ -1,5 +1,9 @@
 # Ascent Practice
 
+<div class="game-hero"></div>
+
+<div class="md-only" markdown="1">
+
 330 hand-written problems for quant research, quant ML and ML PhD interviews. Every problem has progressive hints, a solution built from first principles, the thinking move it trains, the tempting trap, and a variation to test that the idea stuck.
 
 | Section | Problems | Easy | Medium | Hard |
@@ -12,12 +16,15 @@
 | [Miscellaneous](miscellaneous/README.md) | 20 | 6 | 9 | 5 |
 | [Numbers & Plots](numbers-and-plots/README.md) | unlimited drills | | | |
 
-<div class="ascent-summary" data-probability="100" data-combinatorics="30" data-linear-algebra="50" data-ml-dl="100" data-brain-teasers="30" data-miscellaneous="20"></div>
+On the website this page becomes your game dashboard: rank, XP, streak, today's quest and achievements.
+
+</div>
 
 ## Start here
 
-- **[How to practise](how-to-use.md)**: the routine that turns problems into problem-solving ability.
+- **[How to practise](how-to-use.md)**: the routine, and how XP, ranks, quests and achievements work.
+- **[Profile](profile.md)**: your rank, stats, achievements and activity, plus export and import of your progress.
 - **[Thinking moves](thinking-moves.md)**: the 16 transferable ideas, each with every problem that uses it.
-- **[Numbers & Plots](numbers-and-plots/README.md)**: timed mental-maths sprints and chart-reading drills.
+- **[Numbers & Plots](numbers-and-plots/README.md)**: timed mental-maths sprints and chart-reading drills that also earn XP.
 
 Problems are original or classic folklore, written in the style of the Green Book, *Heard on the Street* and *Fifty Challenging Problems in Probability*. They are not copied from those books. Work the books too.

@@ -2,6 +2,8 @@
 
 [Probability](../README.md) › Games, betting & optimal stopping · 10 problems
 
+<div class="game-topic" data-topic="probability/games-betting-optimal-stopping/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

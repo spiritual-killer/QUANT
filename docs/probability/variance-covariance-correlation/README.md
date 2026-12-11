@@ -2,6 +2,8 @@
 
 [Probability](../README.md) › Variance, covariance & correlation · 10 problems
 
+<div class="game-topic" data-topic="probability/variance-covariance-correlation/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

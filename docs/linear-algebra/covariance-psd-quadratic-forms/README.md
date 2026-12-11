@@ -2,6 +2,8 @@
 
 [Linear Algebra (through ML)](../README.md) › Covariance, PSD & quadratic forms · 10 problems
 
+<div class="game-topic" data-topic="linear-algebra/covariance-psd-quadratic-forms/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

@@ -2,6 +2,8 @@
 
 [ML & DL](../README.md) › Optimisation for learning · 10 problems
 
+<div class="game-topic" data-topic="ml-dl/optimisation-for-learning/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

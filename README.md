@@ -20,10 +20,9 @@ Also: [How to practise](docs/how-to-use.md) · [Thinking moves](docs/thinking-mo
 
 1. Push this repository to GitHub (branch `main`).
 2. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
-3. The workflow in `.github/workflows/deploy.yml` builds the site on every push. It appears at `https://<your-username>.github.io/<repo-name>/`.
-4. Optionally set `site_url` in `mkdocs.yml` to that address.
+3. The workflow in `.github/workflows/deploy.yml` builds the site on every push. It appears at **https://spiritual-killer.github.io/QUANT/**.
 
-The website adds search, dark mode, rendered maths, Solved / Partly / Missed / Star marks saved in your browser, and the Numbers & Plots drills.
+The website turns practice into a game: XP, ranks from Intern to Legend, daily quests, streaks, boss problems, 26 achievements, a profile page, and Numbers & Plots drills. It also adds search, dark mode and rendered maths. Progress is saved in your browser and can be exported to another device.
 
 ## Preview locally
 

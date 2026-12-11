@@ -4,6 +4,8 @@ Logic puzzles, number puzzles and classic quant-interview brain teasers.
 
 **30 problems** · 9 easy · 12 medium · 9 hard
 
+<div class="game-section" data-sec="brain-teasers"></div>
+
 ## [Logic & strategy](logic-strategy/README.md)
 
 | # | Problem | Level | Thinking moves |

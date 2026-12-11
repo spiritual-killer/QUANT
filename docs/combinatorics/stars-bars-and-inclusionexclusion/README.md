@@ -2,6 +2,8 @@
 
 [Combinatorics](../README.md) › Stars & bars and inclusion–exclusion · 6 problems
 
+<div class="game-topic" data-topic="combinatorics/stars-bars-and-inclusionexclusion/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

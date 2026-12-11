@@ -4,6 +4,8 @@ Fermi estimation, algorithmic thinking, market making and betting, and informati
 
 **20 problems** · 6 easy · 9 medium · 5 hard
 
+<div class="game-section" data-sec="miscellaneous"></div>
+
 ## [Fermi estimation](fermi-estimation/README.md)
 
 | # | Problem | Level | Thinking moves |

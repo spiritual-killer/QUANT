@@ -1,7 +1,8 @@
 site_name: Ascent Practice
 site_description: 330 problems for quant and ML interviews, with hints and first-principles solutions.
-# Set this to your GitHub Pages address, e.g. https://<username>.github.io/<repo>/
-# site_url: https://example.github.io/ascent-practice/
+site_url: https://spiritual-killer.github.io/QUANT/
+repo_url: https://github.com/spiritual-killer/QUANT
+repo_name: spiritual-killer/QUANT
 docs_dir: docs
 theme:
   name: material
@@ -14,22 +15,20 @@ theme:
     - search.highlight
     - content.code.copy
   palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: blue grey
-      accent: deep orange
-      toggle:
-        icon: material/weather-night
-        name: Dark mode
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: blue grey
-      accent: deep orange
+    - scheme: slate
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
   font:
-    text: Inter
+    text: Barlow
     code: JetBrains Mono
 markdown_extensions:
   - tables
@@ -45,9 +44,11 @@ extra_css:
 extra_javascript:
   - assets/mathjax-config.js
   - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
-  - assets/progress.js
+  - assets/game.js
+  - assets/drills.js
 nav:
   - Home: README.md
+  - Profile: profile.md
   - How to practise: how-to-use.md
   - Thinking moves: thinking-moves.md
   - "Probability":

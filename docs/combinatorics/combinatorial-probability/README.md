@@ -2,6 +2,8 @@
 
 [Combinatorics](../README.md) › Combinatorial probability · 6 problems
 
+<div class="game-topic" data-topic="combinatorics/combinatorial-probability/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

@@ -2,6 +2,8 @@
 
 [Probability](../README.md) › Limit theorems, inequalities & estimation · 10 problems
 
+<div class="game-topic" data-topic="probability/limit-theorems-inequalities-estimation/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

@@ -2,6 +2,8 @@
 
 [ML & DL](../README.md) › Architectures: CNNs, sequence models & transformers · 10 problems
 
+<div class="game-topic" data-topic="ml-dl/architectures-cnns-sequence-models-transformers/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

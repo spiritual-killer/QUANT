@@ -2,6 +2,8 @@
 
 [ML & DL](../README.md) › Trees, ensembles & kernels · 10 problems
 
+<div class="game-topic" data-topic="ml-dl/trees-ensembles-kernels/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

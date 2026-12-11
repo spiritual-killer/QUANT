@@ -2,6 +2,8 @@
 
 [Linear Algebra (through ML)](../README.md) › Projections & least squares · 10 problems
 
+<div class="game-topic" data-topic="linear-algebra/projections-least-squares/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

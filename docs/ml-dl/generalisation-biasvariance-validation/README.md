@@ -2,6 +2,8 @@
 
 [ML & DL](../README.md) › Generalisation, bias–variance & validation · 10 problems
 
+<div class="game-topic" data-topic="ml-dl/generalisation-biasvariance-validation/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

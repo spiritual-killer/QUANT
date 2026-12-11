@@ -2,6 +2,8 @@
 
 [ML & DL](../README.md) › Losses, metrics & calibration · 10 problems
 
+<div class="game-topic" data-topic="ml-dl/losses-metrics-calibration/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

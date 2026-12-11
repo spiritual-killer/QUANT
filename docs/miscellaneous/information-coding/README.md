@@ -2,6 +2,8 @@
 
 [Miscellaneous](../README.md) › Information & coding · 3 problems
 
+<div class="game-topic" data-topic="miscellaneous/information-coding/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

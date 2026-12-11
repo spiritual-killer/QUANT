@@ -2,6 +2,8 @@
 
 [Brain Teasers](../README.md) › Classic quant teasers · 10 problems
 
+<div class="game-topic" data-topic="brain-teasers/classic-quant-teasers/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

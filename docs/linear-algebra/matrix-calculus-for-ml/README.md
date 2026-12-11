@@ -2,6 +2,8 @@
 
 [Linear Algebra (through ML)](../README.md) › Matrix calculus for ML · 10 problems
 
+<div class="game-topic" data-topic="linear-algebra/matrix-calculus-for-ml/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

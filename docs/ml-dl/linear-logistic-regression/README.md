@@ -2,6 +2,8 @@
 
 [ML & DL](../README.md) › Linear & logistic regression · 10 problems
 
+<div class="game-topic" data-topic="ml-dl/linear-logistic-regression/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

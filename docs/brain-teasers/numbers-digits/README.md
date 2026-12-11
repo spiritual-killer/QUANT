@@ -2,6 +2,8 @@
 
 [Brain Teasers](../README.md) › Numbers & digits · 10 problems
 
+<div class="game-topic" data-topic="brain-teasers/numbers-digits/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

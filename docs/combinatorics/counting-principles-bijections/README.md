@@ -2,6 +2,8 @@
 
 [Combinatorics](../README.md) › Counting principles & bijections · 6 problems
 
+<div class="game-topic" data-topic="combinatorics/counting-principles-bijections/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

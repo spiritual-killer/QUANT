@@ -2,6 +2,8 @@
 
 [Probability](../README.md) › Order statistics & uniforms · 10 problems
 
+<div class="game-topic" data-topic="probability/order-statistics-uniforms/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

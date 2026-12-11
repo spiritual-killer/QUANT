@@ -2,6 +2,8 @@
 
 [ML & DL](../README.md) › Probabilistic ML · 10 problems
 
+<div class="game-topic" data-topic="ml-dl/probabilistic-ml/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

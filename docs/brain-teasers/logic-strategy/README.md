@@ -2,6 +2,8 @@
 
 [Brain Teasers](../README.md) › Logic & strategy · 10 problems
 
+<div class="game-topic" data-topic="brain-teasers/logic-strategy/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

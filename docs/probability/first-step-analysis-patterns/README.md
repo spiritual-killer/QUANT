@@ -2,6 +2,8 @@
 
 [Probability](../README.md) › First-step analysis & patterns · 10 problems
 
+<div class="game-topic" data-topic="probability/first-step-analysis-patterns/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

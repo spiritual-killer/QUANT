@@ -2,6 +2,8 @@
 
 [Miscellaneous](../README.md) › Fermi estimation · 5 problems
 
+<div class="game-topic" data-topic="miscellaneous/fermi-estimation/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

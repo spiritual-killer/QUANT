@@ -4,6 +4,8 @@ Machine learning and deep learning reasoning questions with definite answers: ge
 
 **100 problems** · 30 easy · 40 medium · 30 hard
 
+<div class="game-section" data-sec="ml-dl"></div>
+
 ## [Generalisation, bias–variance & validation](generalisation-biasvariance-validation/README.md)
 
 | # | Problem | Level | Thinking moves |

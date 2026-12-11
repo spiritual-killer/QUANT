@@ -2,6 +2,8 @@
 
 [Probability](../README.md) › Conditional probability & Bayes · 10 problems
 
+<div class="game-topic" data-topic="probability/conditional-probability-bayes/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |

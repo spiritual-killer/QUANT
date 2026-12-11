@@ -2,6 +2,8 @@
 
 [ML & DL](../README.md) › Training deep networks · 10 problems
 
+<div class="game-topic" data-topic="ml-dl/training-deep-networks/"></div>
+
 ## Easy
 
 | # | Problem | Thinking moves |
