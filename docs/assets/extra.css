@@ -1,0 +1,13 @@
+.md-typeset details summary { font-weight: 600; }
+.md-typeset table:not([class]) { font-size: .72rem; }
+.ascent-progress { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin: .6rem 0 1rem; }
+.ascent-progress button { border: 1px solid var(--md-default-fg-color--lighter); border-radius: 1rem; padding: .25rem .8rem; font: inherit; font-size: .7rem; font-weight: 600; cursor: pointer; background: none; color: var(--md-default-fg-color); }
+.ascent-progress button[aria-pressed="true"].solved { background: #15784e; border-color: #15784e; color: #fff; }
+.ascent-progress button[aria-pressed="true"].partial { background: #9a6200; border-color: #9a6200; color: #fff; }
+.ascent-progress button[aria-pressed="true"].missed { background: #b5302a; border-color: #b5302a; color: #fff; }
+.ascent-progress button[aria-pressed="true"].star { border-color: #c98a00; color: #c98a00; }
+.ascent-progress .lbl { font-size: .7rem; color: var(--md-default-fg-color--light); }
+.ascent-mark { display: inline-block; width: 1.1em; font-weight: 700; }
+.ascent-mark.solved { color: #15784e; } .ascent-mark.partial { color: #9a6200; } .ascent-mark.missed { color: #b5302a; }
+.ascent-summary:empty { display: none; }
+.ascent-summary { margin: 1rem 0; padding: .8rem 1rem; border-radius: .4rem; background: var(--md-code-bg-color); font-size: .75rem; }
